@@ -219,7 +219,6 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=45.153.34.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=45.154.98.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=45.156.87.0/24
-/ip firewall address-list add list=global_Blacklist_NEW address=45.156.128.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=45.192.178.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=45.192.211.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=45.194.92.0/24
@@ -273,7 +272,6 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=63.80.8.0/22
 /ip firewall address-list add list=global_Blacklist_NEW address=63.246.160.0/19
 /ip firewall address-list add list=global_Blacklist_NEW address=64.15.0.0/20
-/ip firewall address-list add list=global_Blacklist_NEW address=64.62.197.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=64.69.97.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=64.69.98.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=64.69.100.0/23
@@ -295,12 +293,10 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=65.205.64.0/22
 /ip firewall address-list add list=global_Blacklist_NEW address=65.216.208.0/21
 /ip firewall address-list add list=global_Blacklist_NEW address=66.6.59.0/24
-/ip firewall address-list add list=global_Blacklist_NEW address=66.132.159.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=66.132.172.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=66.132.186.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=66.132.195.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=66.198.225.0/24
-/ip firewall address-list add list=global_Blacklist_NEW address=66.240.223.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=67.219.208.0/20
 /ip firewall address-list add list=global_Blacklist_NEW address=69.33.250.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=69.33.252.0/22
@@ -518,11 +514,11 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=102.135.106.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=102.135.110.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=102.192.0.0/13
-/ip firewall address-list add list=global_Blacklist_NEW address=102.200.13.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=102.200.28.0/22
-/ip firewall address-list add list=global_Blacklist_NEW address=102.200.32.0/19
-/ip firewall address-list add list=global_Blacklist_NEW address=102.200.64.0/21
-/ip firewall address-list add list=global_Blacklist_NEW address=102.200.72.0/22
+/ip firewall address-list add list=global_Blacklist_NEW address=102.200.32.0/21
+/ip firewall address-list add list=global_Blacklist_NEW address=102.200.40.0/22
+/ip firewall address-list add list=global_Blacklist_NEW address=102.200.48.0/20
+/ip firewall address-list add list=global_Blacklist_NEW address=102.200.64.0/22
 /ip firewall address-list add list=global_Blacklist_NEW address=102.200.212.0/22
 /ip firewall address-list add list=global_Blacklist_NEW address=102.203.20.0/22
 /ip firewall address-list add list=global_Blacklist_NEW address=102.203.24.0/21
@@ -1420,7 +1416,6 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=104.193.228.0/22
 /ip firewall address-list add list=global_Blacklist_NEW address=104.223.26.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=104.232.96.0/20
-/ip firewall address-list add list=global_Blacklist_NEW address=104.234.112.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=104.243.240.0/20
 /ip firewall address-list add list=global_Blacklist_NEW address=104.244.56.0/21
 /ip firewall address-list add list=global_Blacklist_NEW address=104.244.80.0/22
@@ -1588,7 +1583,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=141.178.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=141.206.128.0/20
 /ip firewall address-list add list=global_Blacklist_NEW address=141.229.156.0/23
-/ip firewall address-list add list=global_Blacklist_NEW address=141.229.252.0/22
+/ip firewall address-list add list=global_Blacklist_NEW address=141.229.254.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=142.102.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=143.92.32.0/19
 /ip firewall address-list add list=global_Blacklist_NEW address=143.136.0.0/16
@@ -1618,7 +1613,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=147.90.214.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=147.90.219.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=147.119.0.0/16
-/ip firewall address-list add list=global_Blacklist_NEW address=147.185.132.0/24
+/ip firewall address-list add list=global_Blacklist_NEW address=147.185.132.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=148.148.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=148.178.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=148.185.0.0/16
@@ -1638,6 +1633,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=151.172.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=151.243.11.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=151.247.207.0/24
+/ip firewall address-list add list=global_Blacklist_NEW address=152.89.168.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=152.109.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=153.14.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=153.51.160.0/22
@@ -1661,6 +1657,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=155.233.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=155.249.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=156.0.199.0/24
+/ip firewall address-list add list=global_Blacklist_NEW address=156.225.1.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=156.234.43.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=156.247.40.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=157.10.176.0/23
@@ -2136,7 +2133,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=192.240.16.0/20
 /ip firewall address-list add list=global_Blacklist_NEW address=192.245.13.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=192.245.14.0/24
-/ip firewall address-list add list=global_Blacklist_NEW address=192.245.34.0/23
+/ip firewall address-list add list=global_Blacklist_NEW address=192.245.35.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=192.245.36.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=192.245.73.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=192.245.74.0/23
@@ -2169,6 +2166,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=193.139.0.0/16
 /ip firewall address-list add list=global_Blacklist_NEW address=193.142.146.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=193.143.1.0/24
+/ip firewall address-list add list=global_Blacklist_NEW address=193.163.125.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=193.178.158.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=193.202.82.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=193.226.76.0/24
@@ -2201,6 +2199,7 @@
 /ip firewall address-list add list=global_Blacklist_NEW address=195.178.110.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=195.178.148.0/23
 /ip firewall address-list add list=global_Blacklist_NEW address=195.181.224.0/20
+/ip firewall address-list add list=global_Blacklist_NEW address=195.184.76.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=196.1.68.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=196.1.108.0/24
 /ip firewall address-list add list=global_Blacklist_NEW address=196.1.134.0/24
